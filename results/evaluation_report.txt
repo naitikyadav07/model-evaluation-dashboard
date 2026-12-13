@@ -1,0 +1,33 @@
+MODEL EVALUATION REPORT
+Dataset: Credit Card Fraud Detection
+Rows: 284807
+Fraud cases: 492
+Legitimate cases: 284315
+
+                     Precision    Recall  F1-score   ROC-AUC    PR-AUC  Accuracy
+Model                                                                           
+Logistic Regression   0.061017  0.918367  0.114431  0.972093  0.718935  0.975545
+Random Forest         0.950000  0.775510  0.853933  0.947299  0.855887  0.999544
+
+Classification reports:
+
+Logistic Regression
+              precision    recall  f1-score   support
+
+           0       1.00      0.98      0.99     56864
+           1       0.06      0.92      0.11        98
+
+    accuracy                           0.98     56962
+   macro avg       0.53      0.95      0.55     56962
+weighted avg       1.00      0.98      0.99     56962
+
+
+Random Forest
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     56864
+           1       0.95      0.78      0.85        98
+
+    accuracy                           1.00     56962
+   macro avg       0.97      0.89      0.93     56962
+weighted avg       1.00      1.00      1.00     56962
